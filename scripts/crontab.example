@@ -1,0 +1,3 @@
+# Main lane every 10 minutes, gap lane 5 minutes later. Each script holds its own lock.
+*/10 * * * * /path/to/seo-playbook/scripts/run.sh
+5-59/10 * * * * /path/to/seo-playbook/scripts/run-variants.sh

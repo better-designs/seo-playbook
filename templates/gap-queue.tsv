@@ -1,0 +1,4 @@
+status	kind	keyword	volume	kd	priority	cluster	target_page	pr
+todo	new	how to vibe code a website	18100	12	high	Vibe coding		
+todo	variant	x cli install	880	25	medium	Setup	https://example.com/blog/x-cli	
+done	variant	x pricing	1300	18	high	Pricing	https://example.com/blog/x-review	#124
