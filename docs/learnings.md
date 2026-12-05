@@ -20,6 +20,10 @@ Each rule below is in the prompts. Most came from running the loop and watching 
 - **Information gain.** Read one forum thread and one video transcript on the query, and answer what the ranking pages skip. Use our own product data where it answers a question, and say how it was counted.
 - **Facts from the vendor, today.** Never carry a price, version or limit from memory or from a competitor page. Show the date ("Prices checked November 2026").
 - **Never invent a number.** If a source does not return it, write that.
+- **Own the head term with a landing page, not a blog post.** Name the URL, title and H1 after what people type, and put the working product under the headline, then examples, steps, use cases and FAQs. One competitor's two pages like this bring most of its Google visits, while hundreds of its blog posts bring almost none.
+- **No thin pages at scale.** Templated pages with a few dozen words and no unique answer bring nothing. Merge or improve a page with no clicks in 90 days; never copy it.
+- **Keep a Markdown pricing page and llms.txt current.** Assistants that quote them get your prices right.
+- **Named is not picked.** Count how often AI answers pick you first, not only how often they name you. A Google #1 can still be absent from every AI answer to the same question.
 - **Build the tool when the results are tools.** When the top results are calculators, generators or templates, build a working widget in the page, not an article about one.
 - **Cover the questions around a decision.** AI search runs several searches behind one question: use cases, pricing, integrations, limits, alternatives.
 - **Shape passages for AI answers.** Read the passage an AI answer quotes and give ours the same shape, 40 to 60 words that stand alone, under the matching question heading.
