@@ -22,6 +22,9 @@ Each rule below is in the prompts. Most came from running the loop and watching 
 - **Never invent a number.** If a source does not return it, write that.
 - **Own the head term with a landing page, not a blog post.** Name the URL, title and H1 after what people type, and put the working product under the headline, then examples, steps, use cases and FAQs. One competitor's two pages like this bring most of its Google visits, while hundreds of its blog posts bring almost none.
 - **No thin pages at scale.** Templated pages with a few dozen words and no unique answer bring nothing. Merge or improve a page with no clicks in 90 days; never copy it.
+- **Prune what Google ignores.** Merge and redirect pages with zero impressions for 90 days or still not indexed after 60, so the crawl goes to pages that earn.
+- **Link the money pages from everywhere.** New comparison and pricing pages get links from related guides on day one, and the best converting ones sit in the footer.
+- **Correct what AI gets wrong about you.** Answers repeat stale facts for months. State the right fact plainly where answers look: the cited page, the pricing Markdown, llms.txt and the FAQ.
 - **Keep a Markdown pricing page and llms.txt current.** Assistants that quote them get your prices right.
 - **Named is not picked.** Count how often AI answers pick you first, not only how often they name you. A Google #1 can still be absent from every AI answer to the same question.
 - **Build the tool when the results are tools.** When the top results are calculators, generators or templates, build a working widget in the page, not an article about one.
