@@ -10,6 +10,7 @@ Each rule below is in the prompts. Most came from running the loop and watching 
 - **Signups beat traffic.** Between two pages with the same problem, fix the one that brings sign-ups.
 - **Check Google before blaming the page.** A falling page during a core update is often the update. Note the dates and wait a full week after the rollout before comparing.
 - **Two pages, one query.** When two of our pages share a query and neither is in the top 5, merge them.
+- **Same meaning is the same page.** Check overlap by what the searcher wants, not by shared words. "Free figma alternatives" belongs on the figma alternatives page. Catching it before the page ships is cheaper than merging two pages after Search Console shows them splitting a query.
 - **Long questions are a gift.** Queries of 8+ words with impressions and no clicks are questions we half answer. Answer them near the top.
 - **Double down on what wins.** When one page family brings most clicks (for us, MCP install pages and "improve <tool> UI" guides), add one more page of that family for a tool with real demand.
 - **Study one competitor a week.** A competitor's traffic usually sits on two or three pages. Their low-difficulty keywords where we have nothing are cheap wins.
