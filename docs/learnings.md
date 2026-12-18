@@ -27,9 +27,9 @@ Each rule below is in the prompts. Most came from running the loop and watching 
 - **Correct what AI gets wrong about you.** Answers repeat stale facts for months. State the right fact plainly where answers look: the cited page, the pricing Markdown, llms.txt and the FAQ.
 - **Keep a Markdown pricing page and llms.txt current.** Assistants that quote them get your prices right.
 - **Named is not picked.** Count how often AI answers pick you first, not only how often they name you. A Google #1 can still be absent from every AI answer to the same question.
-- **Check that AI crawlers get in.** Fetch your pages with each AI search bot's user agent. A CDN rule or a JavaScript-only page can hide a site that robots.txt allows.
+- **Check that AI crawlers get in.** Fetch your pages with each AI search bot's user agent. A CDN rule or a JavaScript-only page can hide a site that robots.txt allows. Confirm a block in the CDN logs, because some CDNs reject a copied user agent but admit the real bot.
 - **Find where AI reads about your competitors.** Answers pick the tool that list articles, forum threads and review profiles name. Log the sources that leave you out, and fix stale facts on profiles you own.
-- **Ask a coding agent, too.** If developers install your product, test whether an agent recommends it and can install it from your docs alone.
+- **Ask a coding agent, too.** If developers install your product, test whether an agent recommends it, then have it install the product from your docs alone in a clean project.
 - **Build the tool when the results are tools.** When the top results are calculators, generators or templates, build a working widget in the page, not an article about one.
 - **Cover the questions around a decision.** AI search runs several searches behind one question: use cases, pricing, integrations, limits, alternatives.
 - **Shape passages for AI answers.** Read the passage an AI answer quotes and give ours the same shape, 40 to 60 words that stand alone, under the matching question heading.
