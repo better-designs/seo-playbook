@@ -28,7 +28,7 @@ Two checks we learned to run on top:
 
 Pages with sign-ups win ties over pages with only traffic. We also check how many sessions come from AI assistants (ChatGPT, Perplexity, Claude, Gemini, Copilot referrers); that number decides how many buyer prompts are worth tracking.
 
-Build it on: the GA4 Data API `runReport`, dimensions `landingPage`, `sessionSource`, `date`, plus your sign-up event.
+Build it on: the GA4 Data API `runReport`, dimensions `landingPage`, `sessionSource`, `sessionMedium`, `date`, plus your sign-up event. The AI assistant count sums the session medium `ai-assistant`, which GA4 has set for recognised assistants since 13 May 2026, and adds assistant hosts that still arrive as `referral` or `(not set)`.
 
 ## Keyword research and the keyword catalog
 
